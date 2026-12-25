@@ -1,0 +1,17 @@
+{
+  "name": "Anna — O Labirinto da Mente Brilhante",
+  "short_name": "Anna",
+  "description": "Plataforma + quebra-cabeças em 12 fases difíceis, feito para a Anna.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#141A3D",
+  "theme_color": "#141A3D",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
